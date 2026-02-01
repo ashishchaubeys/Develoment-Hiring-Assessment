@@ -1,0 +1,514 @@
+<!-- Swiper CSS -->
+<link rel="stylesheet"
+ href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+
+
+{%- style -%}
+  
+
+    
+    /* MAIN CONTAINER */
+    .desktop-hero {
+        max-width:1440px;
+    margin:0 auto;
+    padding: 0px 80px;
+    background: url("{{ section.settings.bg-container | image_url }}");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    }
+    .hero-container{
+    padding-top: 64px;
+    padding-bottom: 64px;
+    }
+
+    /* HERO SECTION */
+
+    .hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:80px;
+    /* margin: 64px 80px; */
+    max-width: 1280px;
+    }
+
+    /* LEFT */
+
+    .hero-left{
+    /* flex:1; */
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    }
+
+    .hero-left h1 {
+        font-family: 'Cormorant', serif;
+        font-weight: 700;
+        font-size: 56px;
+        line-height: 1.2;
+        letter-spacing: -0.025em;
+        color: #9333EA;
+    }
+    
+
+   .hero-left p {
+        font-family: Open Sans;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 20px;
+        line-height: 129%;
+        letter-spacing: 0;
+        margin: 24px 0 32px 0;
+        color: #000000CC;
+    }
+
+    .btn {
+        background: linear-gradient(90deg, #9333EA 0%, #2563EB 100%);
+        border: none;
+        color: #FFFFFF;
+        padding: 12px 24px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: .3s;
+        font-family: Open Sans;
+        font-weight: 600;
+        font-style: normal;
+        font-size: 16px;
+        line-height: 155%;
+        letter-spacing: 0.6px;
+    }
+
+    .btn:hover{
+    transform:translateY(-3px);
+    }
+
+    .customers {
+        margin-top: 16px;
+        color: #000000CC;
+        font-family: Open Sans;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 14px;
+        line-height: 129%;
+        letter-spacing: 0;
+        text-transform: capitalize;
+        position: relative;
+        display: inline-block;
+    }
+
+    .customers::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;                     /* space below text */
+      width: 100%;
+      border-bottom: 1px solid #000000CC;
+  }
+
+    /* RIGHT IMAGE */
+
+    .hero-right{
+    /* flex:1; */
+    width: 50%;
+    }
+
+    .hero-right img{
+    width:100%;
+    /* border-radius:20px; */
+    object-fit: contain;
+    }
+
+    /* DIVIDER */
+
+    .divider{
+    margin:70px 0;
+    height:1px;
+    background:#ddd;
+    }
+
+    /* REVIEW SECTION */
+
+    .review-wrapper{
+    position:relative;
+    }
+
+    .swiper{
+    padding-bottom:50px;
+    }
+
+    .review-card{
+    text-align:center;
+    max-width: 850px;
+    margin:auto;
+    position: relative;
+    border-top: 1px solid #00000080;
+    margin-top: 48px;
+    
+    }
+
+    .review-text {
+        font-family: Open Sans;
+        font-weight: 600;
+        font-style: inherit;
+        font-size: 22px;
+        line-height: 155%;
+        letter-spacing: 0.6px;
+        text-align: center;
+        margin-top: 48px;
+        padding: 0 38px;
+        position: relative;
+
+    }
+    
+
+    .stars{
+    color:#000;
+    margin-bottom:0px
+    }
+
+  .reviewer span {
+      color: #000000CC;
+      font-family: Open Sans;
+      font-weight: 400;
+      font-style: inherit;
+      font-size: 14px;
+      line-height: 155%;
+      letter-spacing: 0.6px;
+  }
+  .date_form {
+      color: #000000CC;
+      font-family: Open Sans;
+      font-weight: 400;
+      font-style: inherit;
+      font-size: 12px;
+      line-height: 155%;
+      letter-spacing: 0.6px;
+  }
+    /* arrows */
+
+  .swiper-button-next,
+  .swiper-button-prev{
+    color:#5b5ce2;
+  }
+
+    /* dots */
+
+  .swiper-pagination-bullet-active{
+    background:#5b5ce2;
+  }
+
+  .swiper-button-disabled{
+    opacity:0 !important;
+    pointer-events:none;
+  }
+
+
+    /*  */
+  div:empty { display: block; }
+
+
+  .swiper-button-next::after,
+  .swiper-button-prev::after {
+      display: none; /* removes default arrow */
+  }
+
+  .custom-next {
+      width: 50px;
+      height: 50px;
+  }
+  .swiper-button-prev svg {
+      transform: rotate(180deg);
+  }
+
+  .swiper-button-next, .swiper-button-prev {
+      width: 32px;
+      height: 32px;
+      padding: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid #000;
+      box-sizing: border-box;
+      position: absolute;
+      top: 65%;
+      margin-left: -12px;
+      margin-right: -12px;
+  }
+  .review-meta{
+    display:flex;
+    flex-direction:row; /* or row */
+    align-items:center;
+    gap:8px;
+    justify-content: center;
+  }
+
+
+/* Media Responsive */
+  /* Small laptops */
+@media (max-width: 1024px) {
+    .hero-right img {
+      width: 100%;
+      /* border-radius: 20px; */
+      object-fit: contain;
+      height: 100%;
+      /* object-position: center right; */
+  }
+  .swiper-button-next, .swiper-button-prev {
+    top: 90%;
+    margin-left: 0px;
+    margin-right: 0px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+  .mobile-hero {
+      background: url('https://cdn.shopify.com/s/files/1/0594/6690/7742/files/Mobile_Hero_1.png?v=1769905463') !important;
+      background-size: cover !important;
+      background-position: center center !important;
+      background-repeat: no-repeat !important;
+  }
+  .hero-left h1 { margin: 0; }
+  .hero-container {
+      padding-top: 48px;
+      padding-bottom: 48px;
+  }
+ 
+  .desktop-hero {
+    background: none;
+  }
+    .hero {
+      
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      flex-direction: column;
+      width: 100%;
+  }
+  .hero-left {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+  }
+  .hero-left p {
+      text-align: center;
+  }
+  .hero-right {
+      width: 100%;
+  }
+  .swiper-button-next, .swiper-button-prev { display: none; }
+  .review-text { padding: 0; font-size: 18px; margin-top: 24px; }
+  .review-card { margin-top: 24px;}
+  .desktop-hero {
+      width: 100%;
+      padding: 0px 16px;
+    }
+}
+
+
+
+{%- endstyle -%}
+
+
+{% comment %} **********************************HTML STRUCTURE********************************* {% endcomment %}
+
+  <div class="hero-container">
+
+  <!-- HERO -->
+  <section class="hero">
+
+    <div class="hero-left">
+      <h1>{{ section.settings.main_title }}</h1>
+
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+        sed do eiusmod tempor incididunt ut.
+      </p>
+
+      <button class="btn">Shop Now</button>
+      <div class="customers">{{ section.settings.customer_inputs }}</div>
+    </div>
+
+    <div class="hero-right">
+      {{ section.settings.main_image
+        | image_url: width: 600
+        | image_tag:
+          loading: 'lazy',
+          width: 600,
+          height: 400
+      }}
+    </div>
+
+  </section>
+
+  <!-- REVIEW SLIDER -->
+  <div class="review-wrapper">
+
+    <div class="swiper reviewSwiper">
+      <div class="swiper-wrapper">
+
+        {% for block in section.blocks %}
+          {% case block.type %}
+            {% when 'review_slide' %}
+
+              <div class="swiper-slide" {{ block.shopify_attributes }}>
+                <div class="review-card">
+
+                  {% if block.settings.review_text != blank %}
+                    <div class="review-text">
+                      {{ block.settings.review_text }}
+                    </div>
+                  {% endif %}
+
+                  <div class="review-meta">
+
+                    <div class="stars">★★★★★</div>
+
+                    {% if block.settings.reviewer_name != blank %}
+                      <div class="reviewer">
+                        <img src="https://cdn.shopify.com/s/files/1/0594/6690/7742/files/Vector.svg?v=1769890693" alt="icon">
+                        <span>{{ block.settings.reviewer_name }}</span>
+                        <img src="https://cdn.shopify.com/s/files/1/0594/6690/7742/files/Vector.svg?v=1769890693" alt="icon">
+                      </div>
+                    {% endif %}
+
+                    {% if block.settings.date_text != blank %}
+                      <div class="date_form">
+                        {{ block.settings.date_text | date: "%d/%m/%Y" }}
+                      </div>
+                    {% endif %}
+
+                  </div>
+                  <!-- arrows -->
+                    {% comment %} <div class="swiper-button-next"></div> {% endcomment %}
+                    <div class="swiper-button-next custom-next">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path
+                            d="M7.99481 3.29297C8.00957 3.2931 8.01623 3.2956 8.01923 3.29688C8.02257 3.2983 8.03291 3.303 8.0495 3.31934L12.6794 7.94922V7.9502C12.6969 7.96788 12.704 7.9783 12.7057 7.98145V7.98242C12.7071 7.98567 12.7087 7.99069 12.7087 8.00098C12.7086 8.01093 12.7077 8.01517 12.7067 8.01758L12.7057 8.01855C12.704 8.02156 12.6981 8.03169 12.6823 8.04785L8.04657 12.6797C8.02727 12.6988 8.01507 12.7044 8.01141 12.7061C8.00902 12.7071 8.00477 12.709 7.99481 12.709C7.98962 12.709 7.98694 12.7082 7.98602 12.708H7.98407L7.95673 12.6855L7.95184 12.6807C7.93538 12.6641 7.931 12.6548 7.93036 12.6533C7.92991 12.6523 7.92841 12.6483 7.92841 12.6367C7.92841 12.625 7.92999 12.621 7.93036 12.6201L7.95184 12.5928L12.4772 8.06738H3.13446C3.10988 8.06734 3.0991 8.06356 3.09637 8.0625L3.0827 8.05273L3.07196 8.03906C3.07105 8.03678 3.06708 8.02566 3.06708 8C3.06708 7.97434 3.07105 7.96322 3.07196 7.96094L3.0827 7.94727C3.0906 7.93938 3.09481 7.93812 3.09637 7.9375C3.09909 7.93645 3.10986 7.93266 3.13446 7.93262H12.4772L11.6237 7.07812L7.95575 3.41113C7.93931 3.39469 7.93448 3.3846 7.93329 3.38184C7.93224 3.37938 7.9305 3.37341 7.93036 3.35938C7.93029 3.35249 7.93094 3.34788 7.93134 3.3457C7.93171 3.34371 7.9319 3.34182 7.93231 3.34082C7.93313 3.33894 7.93711 3.33026 7.95184 3.31543L7.95282 3.31445C7.96857 3.29865 7.9775 3.29522 7.97821 3.29492C7.97903 3.29459 7.98044 3.29427 7.98212 3.29395C7.98418 3.29357 7.98822 3.29293 7.99481 3.29297Z"
+                            fill="black" stroke="black" />
+                        </svg>
+                    </div>
+
+                    {% comment %} <div class="swiper-button-prev"></div> {% endcomment %}
+
+                    <div class="swiper-button-prev custom-prev">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path
+                            d="M7.99481 3.29297C8.00957 3.2931 8.01623 3.2956 8.01923 3.29688C8.02257 3.2983 8.03291 3.303 8.0495 3.31934L12.6794 7.94922V7.9502C12.6969 7.96788 12.704 7.9783 12.7057 7.98145V7.98242C12.7071 7.98567 12.7087 7.99069 12.7087 8.00098C12.7086 8.01093 12.7077 8.01517 12.7067 8.01758L12.7057 8.01855C12.704 8.02156 12.6981 8.03169 12.6823 8.04785L8.04657 12.6797C8.02727 12.6988 8.01507 12.7044 8.01141 12.7061C8.00902 12.7071 8.00477 12.709 7.99481 12.709C7.98962 12.709 7.98694 12.7082 7.98602 12.708H7.98407L7.95673 12.6855L7.95184 12.6807C7.93538 12.6641 7.931 12.6548 7.93036 12.6533C7.92991 12.6523 7.92841 12.6483 7.92841 12.6367C7.92841 12.625 7.92999 12.621 7.93036 12.6201L7.95184 12.5928L12.4772 8.06738H3.13446C3.10988 8.06734 3.0991 8.06356 3.09637 8.0625L3.0827 8.05273L3.07196 8.03906C3.07105 8.03678 3.06708 8.02566 3.06708 8C3.06708 7.97434 3.07105 7.96322 3.07196 7.96094L3.0827 7.94727C3.0906 7.93938 3.09481 7.93812 3.09637 7.9375C3.09909 7.93645 3.10986 7.93266 3.13446 7.93262H12.4772L11.6237 7.07812L7.95575 3.41113C7.93931 3.39469 7.93448 3.3846 7.93329 3.38184C7.93224 3.37938 7.9305 3.37341 7.93036 3.35938C7.93029 3.35249 7.93094 3.34788 7.93134 3.3457C7.93171 3.34371 7.9319 3.34182 7.93231 3.34082C7.93313 3.33894 7.93711 3.33026 7.95184 3.31543L7.95282 3.31445C7.96857 3.29865 7.9775 3.29522 7.97821 3.29492C7.97903 3.29459 7.98044 3.29427 7.98212 3.29395C7.98418 3.29357 7.98822 3.29293 7.99481 3.29297Z"
+                            fill="black" stroke="black" />
+                        </svg>
+                    </div>
+                </div>
+              </div>
+
+          {% endcase %}
+        {% endfor %}
+
+      </div>
+    </div>
+
+
+
+    <!-- Pagination -->
+    <div class="swiper-pagination"></div>
+
+  </div>
+
+</div>
+
+{% comment %} **********************************HTML STRUCTURE********************************* {% endcomment %}
+
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+
+  const swiper = new Swiper(".reviewSwiper", {
+
+    loop:false,
+    grabCursor:true,
+    spaceBetween:30,
+
+    autoplay:{
+      delay:14000,
+      disableOnInteraction:false,
+    },
+
+    pagination:{
+      el:".swiper-pagination",
+      clickable:true,
+    },
+
+    navigation:{
+      nextEl:".swiper-button-next",
+      prevEl:".swiper-button-prev",
+    }
+
+  });
+
+</script>
+
+
+
+{% schema %}
+    {
+        "name": "Desktop Hero",
+        "tag": "section",
+        "class": "desktop-hero mobile-hero",
+        "settings": [
+            {
+                "type": "header", "content": "Background",
+            },
+            {
+                "type": "image_picker", "id": "bg-container", "label": "Add Background"
+            },
+            {
+                "type": "text", "id": "main_title", "label": "Title"
+            },
+            { "type": "text", "id": "main_description", "label": "Description" },
+            { "type": "text", "id": "customer_inputs", "label": "Customer Inputs" },
+            { "type": "text", "id": "button_text", "label": "Button" },
+            { "type": "url", "id": "button_link", "label": "Link Button" },
+            { "type": "header", "content": "Right Side Image" },
+            { "type": "image_picker", "id": "main_image", "label": "Add Image" },
+        ],
+        "blocks": [
+            {
+                "type": "review_slide",
+                "name": "Review Slide",
+                "settings": [
+                    {
+                        "type": "text",
+                        "id": "review_text",
+                        "label": "Review Text"
+                    },
+                    {
+                        "type": "text",
+                        "id": "reviewer_name",
+                        "label": "Reviewer Name"
+                    },
+                    {
+                        "type": "text",
+                        "id": "date_text",
+                        "label": "Date",
+                        "default": "22/09/1996",
+                        "placeholder": "DD/MM/YYYY"
+                    }
+
+                ]
+            }
+            ],
+
+        "presets": [
+            {
+                "name": "Desktop Hero"
+            }
+        ],
+    }
+{% endschema %}
